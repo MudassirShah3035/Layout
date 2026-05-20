@@ -93,7 +93,7 @@ nav {
     width: 100vw;
     align-items: center;
     justify-content: center;
-    background: url("magnific-hero-05-2x.avif");
+    background: url("image/magnific-hero-05-2x.avif");
     object-fit: fill;
     background-position: center center;
     background-size: max(1200px, 100vw);
@@ -245,7 +245,7 @@ nav {
 .video .vid1 {
     height: 20rem;
     width: 18rem;
-    background: url("image-generator-header.avif");
+    background: url("/image/image-generator-header.avif");
     border-radius: 10px;
     text-align: center;
     cursor: pointer;
@@ -270,7 +270,7 @@ nav {
 .video .vid2 {
     height: 20rem;
     width: 18rem;
-    background: url("brew.png");
+    background: url("image/brew.png");
     border-radius: 10px;
     text-align: center;
     cursor: pointer;
@@ -294,7 +294,7 @@ nav {
 .video .vid3 {
     height: 20rem;
     width: 18rem;
-    background: url("hero1.avif");
+    background: url("image/hero1.avif");
     border-radius: 10px;
     text-align: center;
     cursor: pointer;
@@ -319,7 +319,7 @@ nav {
 .video .vid4 {
     height: 20rem;
     width: 18rem;
-    background: url("delete-replace-objects.webp");
+    background: url("image/delete-replace-objects.webp");
     border-radius: 10px;
     text-align: center;
     cursor: pointer;
@@ -344,7 +344,7 @@ nav {
 
 .lastt {
     height: 30rem;
-    background: url("start-2x.avif");
+    background: url("image/start-2x.avif");
     background-size: 100% auto;
     background-repeat: no-repeat;
     background-position: center center;
